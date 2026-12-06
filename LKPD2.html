@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      //  soal 1 (hitung gaji)
+        let nama = prompt ("masukkan nama")
+        let gajipokok = Number(prompt ("masukkan gaji pokok"))
+        let tunj = 0.20 * gajipokok
+        let pjk  = 0.15 * (gajipokok + tunj)
+        let gajiBersih = gajipokok + tunj - pjk
+            window.alert ("nama : " + nama)
+            window.alert ("gajipokok : " + gajipokok)
+            window.alert ("tunjangan : " + tunj)
+            window.alert ("pajak : " + pjk)
+            window.alert ("gajiBersih : " + gajiBersih)
+
+       // soal 2 studycase//
+        let jam = Number(prompt ("masukkan jam"))
+        let menit = Number(prompt ("masukkan menit"))
+        let detik = Number(prompt ("masukkan detik"))
+        let totalDetik = jam * 3600 + menit * 60 + detik
+            alert ("totalDetik : " + totalDetik)
+
+        
+        //soal 3 studycase//
+       let totaldetik = Number(prompt ("masukkan total detik"))
+       let Jam = Math.floor(totaldetik / 3600) 
+       let sisa_detik_jam = totaldetik % 3600;
+       let Menit = Math.floor(sisa_detik_jam / 60);
+       let Detik = sisa_detik_jam % 60;
+
+          alert ("======Konversi Detik======\n" +
+         " Total detik : " + totaldetik + "\n" +
+         " Jam : " + Jam + "\n" +
+         " Menit : " + Menit + "\n" +
+         " Detik : " + Detik );
+    </script>
+</body>
+</html>
